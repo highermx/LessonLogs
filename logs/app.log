@@ -1,0 +1,3 @@
+2025-11-05 08:02:07 [main] INFO   org.example.CoffeeOrderBoard - Добавлен заказ №1 для клиента 'Иван Сидоров'
+2025-11-05 08:02:07 [main] INFO   org.example.CoffeeOrderBoard - Текущее состояние очереди:
+2025-11-05 08:02:07 [main] INFO   org.example.CoffeeOrderBoard - Выдан заказ №1 клиенту 'Иван Сидоров'
